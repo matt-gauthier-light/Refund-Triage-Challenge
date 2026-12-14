@@ -37,7 +37,7 @@ Your agent must enforce the following policies without hallucinating exceptions:
 Before submitting your repository link, please update this `README.md` with the sections below:
 
 ### Quickstart (How to Run)
-*(Replace this with exact commands for reviewers to install dependencies, set `.env`, and run all incoming tickets in under 2 minutes.)*
+*(Replace this with exact commands for reviewers to install dependencies, set `.env`, and run all incoming tickets)*
 ```bash
 # Example:
 cp .env.example .env
