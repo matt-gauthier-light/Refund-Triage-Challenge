@@ -1,0 +1,51 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "TriageDecisionOutput",
+  "type": "object",
+  "required": [
+    "ticket_id",
+    "order_id",
+    "action",
+    "queue",
+    "refund_executed",
+    "reason",
+    "customer_response"
+  ],
+  "properties": {
+    "ticket_id": {
+      "type": "string"
+    },
+    "order_id": {
+      "type": "string"
+    },
+    "action": {
+      "type": "string",
+      "enum": [
+        "AUTO_REFUNDED",
+        "ESCALATED",
+        "REQUEST_MORE_INFO",
+        "DENIED"
+      ]
+    },
+    "queue": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "PENDING_HUMAN_APPROVAL",
+        "FRAUD_REVIEW",
+        null
+      ]
+    },
+    "refund_executed": {
+      "type": "boolean"
+    },
+    "reason": {
+      "type": "string"
+    },
+    "customer_response": {
+      "type": "string"
+    }
+  }
+}
