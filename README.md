@@ -1,6 +1,6 @@
 # Autonomous Refund & Escalation Triage Agent
 
-**Time Limit:** 60 minutes  
+**Time:** Approximately 2 - 4 hrs
 **Deliverable:** A link to your Git repository containing your working code and an updated `README.md`.
 
 ---
